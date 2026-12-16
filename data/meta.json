@@ -1,11 +1,11 @@
 {
-  "last_run": "2026-12-15T10:02:34+00:00",
-  "new_rows": 123,
-  "total_rows": 12750,
+  "last_run": "2026-12-16T05:55:34+00:00",
+  "new_rows": 108,
+  "total_rows": 12858,
   "sources": {
-    "CoinDesk": "ok (12)",
-    "Cointelegraph": "ok (14)",
-    "Decrypt": "ok (21)",
+    "CoinDesk": "ok (8)",
+    "Cointelegraph": "ok (10)",
+    "Decrypt": "ok (22)",
     "Google News BTC": "ok (100)",
     "Google News ETH": "ok (100)",
     "Google News SOL": "ok (100)",
@@ -13,6 +13,6 @@
     "r/ethereum": "failed: HTTPError",
     "r/solana": "failed: HTTPError",
     "r/CryptoCurrency": "failed: HTTPError",
-    "Yahoo Finance": "ok (360)"
+    "Yahoo Finance": "ok (537)"
   }
 }
