@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-18T12:39:01+00:00",
-  "new_rows": 40,
-  "total_rows": 13143,
+  "last_run": "2026-12-18T21:56:11+00:00",
+  "new_rows": 46,
+  "total_rows": 13189,
   "sources": {
     "CoinDesk": "ok (6)",
-    "Cointelegraph": "ok (18)",
+    "Cointelegraph": "ok (17)",
     "Decrypt": "ok (20)",
     "Google News BTC": "ok (100)",
     "Google News ETH": "ok (100)",
